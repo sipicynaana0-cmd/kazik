@@ -1,0 +1,22 @@
+{
+  "1504419126230388766": {
+    "balance": 0,
+    "total_won": 0,
+    "total_lost": 200,
+    "games_played": 1,
+    "last_daily": null,
+    "daily_streak": 0,
+    "tasks": {},
+    "tasks_date": null
+  },
+  "1287021311541121085": {
+    "balance": 9900000,
+    "total_won": 400,
+    "total_lost": 0,
+    "games_played": 1,
+    "last_daily": null,
+    "daily_streak": 0,
+    "tasks": {},
+    "tasks_date": null
+  }
+}
